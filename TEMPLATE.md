@@ -1,6 +1,6 @@
 
 <h4 align="center">✨ You've reached me ✨</h4>
-<h2 align="center">Technical Lead for the Digital Experience Squad / Engineering Manager @ Pharmacy2U</h2>
+<h2 align="center">Technical Lead / Engineering Manager</h2>
 
 <p align="center"><strong><a href="https://www.theoclapperton.co.uk/">Website</a> • <a href="https://www.linkedin.com/in/theoclapperton/">Linkedin</a></strong></p>
 
